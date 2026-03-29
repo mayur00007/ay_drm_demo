@@ -1,0 +1,36 @@
+# Credentials & secrets
+cred.txt
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Misc
+*.xlsx
+jobs-store.json
